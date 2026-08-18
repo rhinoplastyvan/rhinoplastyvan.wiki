@@ -5,4 +5,5 @@ Our rhinoplasty practice in Vancouver specializes in both aesthetic nose reshapi
 [Rhinoplasty Vancouver](https://rhinoplastyvancouver.ca)
 
 
-![Uploading screencapture-rhinoplastyvancouver-ca-2026-08-10-10_46_39.jpg…](screencapture-rhinoplastyvancouver-ca-2026-08-10-10_46_39.jpg)
+
+![Uploading image.png…](https://a4.pbase.com/g13/33/8712033/2/176502567.29db359f.JPEG)
